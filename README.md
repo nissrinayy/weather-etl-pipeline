@@ -31,18 +31,8 @@ The pipeline runs daily and provides insights into weather patterns for London.
 
 ## 🏗️ Architecture
 
-```
-┌─────────────┐      ┌──────────────┐      ┌──────────────┐      ┌─────────────┐
-│ Open-Meteo  │─────>│   Apache     │─────>│ Python ETL   │─────>│ PostgreSQL  │
-│     API     │      │   Airflow    │      │   Scripts    │      │   Database  │
-└─────────────┘      └──────────────┘      └──────────────┘      └─────────────┘
-                            │
-                            v
-                     ┌──────────────┐
-                     │  DBeaver UI  │
-                     │ (Monitoring) │
-                     └──────────────┘
-```
+<img width="1806" height="358" alt="Screenshot 2025-12-15 113322" src="https://github.com/user-attachments/assets/062e1618-eef7-4ad9-9128-15d9268c7c49" />
+
 
 ## ✨ Features
 
@@ -170,10 +160,6 @@ weather-etl-pipeline/
 │   │   └── weather_etl_dag.py       # Main DAG file
 │   └── logs/                        # Airflow logs
 │
-├── screenshots/                     # Project screenshots
-│   ├── airflow_ui.png
-│   ├── dag_graph.png
-│   └── dbeaver_query.png
 │
 ├── docs/
 │   └── SETUP.md                     # Detailed setup guide
@@ -181,7 +167,6 @@ weather-etl-pipeline/
 ├── requirements.txt                 # Python dependencies
 ├── .gitignore
 ├── README.md
-└── LICENSE
 ```
 
 ## 🔄 Pipeline Details
@@ -232,6 +217,25 @@ CREATE TABLE weather_data (
 - Daily data points collected: 1
 - Database size growth: ~1KB per day
 
+
+## 📸 Screenshots
+
+### Airflow DAG View
+<img width="2787" height="1350" alt="Screenshot 2025-12-15 112404" src="https://github.com/user-attachments/assets/f92286c3-60e9-4fd4-ac8b-5c81d9828046" />
+
+
+### Database Query Results
+<img width="1602" height="220" alt="Screenshot 2025-12-15 112622" src="https://github.com/user-attachments/assets/3bf15901-c7c5-43b8-b0b2-a7dadb7f2cdd" />
+
+
+### Airflow Graph View
+<img width="2370" height="925" alt="Screenshot 2025-12-15 112454" src="https://github.com/user-attachments/assets/190a801b-f646-49c5-8605-06fc4226aa2f" />
+
+### Task Duration View
+<img width="485" height="344" alt="Screenshot 2025-12-15 112520" src="https://github.com/user-attachments/assets/60f24ab9-d131-49e0-aebd-2dcd2721e5bf" />
+
+
+
 ## 🎓 What I Learned
 
 - Building production-ready ETL pipelines
@@ -255,19 +259,7 @@ CREATE TABLE weather_data (
 - [ ] Add CI/CD pipeline with GitHub Actions
 - [ ] Implement data deduplication logic
 
-## 🤝 Contributing
 
-Contributions are welcome! Please feel free to submit a Pull Request.
-
-1. Fork the project
-2. Create your feature branch (`git checkout -b feature/AmazingFeature`)
-3. Commit your changes (`git commit -m 'Add some AmazingFeature'`)
-4. Push to the branch (`git push origin feature/AmazingFeature`)
-5. Open a Pull Request
-
-## 📝 License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
 ## 👤 Author
 
@@ -283,16 +275,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 - [Open-Meteo API](https://open-meteo.com/)
 - Original article by [Yadavprachi](https://medium.com/@yadavprachi5898)
 
-## 📸 Screenshots
 
-### Airflow DAG View
-*Add your screenshot here*
-
-### Database Query Results
-*Add your screenshot here*
-
-### Pipeline Execution
-*Add your screenshot here*
 
 ---
 
